@@ -1,0 +1,7 @@
+.diagram-wrap{overflow:hidden}
+.map-title,.column-labels{display:none}
+.column-labels span{height:23px;border:0;border-radius:5px;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:700;letter-spacing:0;padding:0}
+.column-labels .task{background:#ef5965}.column-labels .activity{background:#f6a91e}.column-labels .skill{background:#25adbd}.column-labels .knowledge{background:#ff9e78}
+.react-flow{margin-top:0}.react-flow__node{box-shadow:none}
+.react-flow__handle{opacity:0!important;pointer-events:none!important}
+.react-flow__minimap,.react-flow__attribution{display:none!important}
